@@ -1,0 +1,13 @@
+# Local datasets, model files, and catalog features
+*.gz
+*.npz
+*.npy
+*.faiss
+*.ubj
+/raw_catalog_tfidf_aligned/
+/raw_validation_targets_with_eligibility.csv
+
+# Saved evaluation batches
+/test_5core_four_source_three_methods_v1/
+/validation_5core_four_source_three_methods_v1/
+/validation_5core_pop100_personal300_v1/

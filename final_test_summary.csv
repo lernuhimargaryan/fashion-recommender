@@ -1,0 +1,4 @@
+Method,Full 5-core hits,Full HR@10 / Recall@10 (%),Sampled 101 hits,Sampled HR@10 / Recall@10 (%),Sampled AUC,Overall full HR@10 (%)
+Recent popularity,679,1.5573,32041,73.4852,0.9231,1.1654
+LambdaMART,479,1.0986,31469,72.1733,0.9140,0.8221
+50/50 hybrid,582,1.3348,32394,74.2948,0.9236,0.9989
